@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/widget_root_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:src="@drawable/widget_bg_r24" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="6dp">
+
+        <FrameLayout
+            android:id="@+id/btn_prev"
+            android:layout_width="34dp"
+            android:layout_height="match_parent">
+            <ImageView
+                android:id="@+id/btn_prev_bg"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="fitXY"
+                android:src="@drawable/widget_bg_r16" />
+            <ImageView
+                android:id="@+id/btn_prev_icon"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_gravity="center"
+                android:contentDescription="Назад"
+                android:src="@drawable/ic_chevron_left" />
+        </FrameLayout>
+
+        <include
+            layout="@layout/widget_carousel_flipper_compact"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginHorizontal="5dp"
+            android:layout_weight="1" />
+
+        <FrameLayout
+            android:id="@+id/btn_next"
+            android:layout_width="34dp"
+            android:layout_height="match_parent">
+            <ImageView
+                android:id="@+id/btn_next_bg"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="fitXY"
+                android:src="@drawable/widget_bg_r16" />
+            <ImageView
+                android:id="@+id/btn_next_icon"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_gravity="center"
+                android:contentDescription="Вперёд"
+                android:src="@drawable/ic_chevron_right" />
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>

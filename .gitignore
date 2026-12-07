@@ -1,0 +1,66 @@
+# ---------- Android / Gradle ----------
+.gradle/
+build/
+/captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+*.iml
+.idea/
+*.hprof
+
+# ---------- Подписи и секреты (никогда не коммитить) ----------
+*.keystore
+*.jks
+*.p12
+*.pem.bak
+keystore.properties
+signing.properties
+*.env
+.env.*
+google-services.json
+google-services.json.lock
+
+# ---------- Сборки и релизы ----------
+*.apk
+*.aab
+*.ap_
+*.dex
+*.jar
+releases/
+dist/
+
+# ---------- Чужие артефакты и результаты разбора ----------
+# Оригинальный APK «Учусь в Кузбассе», нативные библиотеки,
+# дампы DEX/AOT и скрипты извлечения в репозиторий НЕ входят.
+*.so
+*.so.*
+*.zip
+uchuss_v_kuzbass_isxodnik.zip
+libapp.so
+classes.dex
+classes*.dex
+decompiled/
+scan_txt/
+aot_*.txt
+dex_*.txt
+hex_*.txt
+original_strings_*.txt
+base64_search.txt
+wide_search.txt
+deeplinks.txt
+raw_aot_extract.py
+probe_*.ps1
+
+# ---------- Внутренние файлы ----------
+issues.md
+gemini.md
+GEMINI.md
+update.md
+tiktok_ads.md
+.agents/
+promo_*/
+
+# ---------- ОС ----------
+.DS_Store
+Thumbs.db

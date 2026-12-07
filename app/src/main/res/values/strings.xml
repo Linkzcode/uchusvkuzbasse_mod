@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Учусь в Кузбассе Expressive</string>
+
+    <string name="widget_schedule_label">Расписание уроков</string>
+    <string name="widget_schedule_desc">Текущий и следующий урок с живым фоном-прогрессбаром и полным расписанием</string>
+
+    <string name="widget_marks_label">Оценки и GPA</string>
+    <string name="widget_marks_desc">Средний балл, свежие оценки, вес и сводка по предметам</string>
+
+    <string name="widget_homework_label">Домашние задания</string>
+    <string name="widget_homework_desc">Счётчик ДЗ и ЦДЗ с отметкой выполнения прямо на рабочем столе</string>
+
+    <string name="widget_carousel_label">Карусель дня</string>
+    <string name="widget_carousel_desc">M3 Expressive карусель всех данных: урок, оценки, ДЗ, питание, каникулы</string>
+
+    <string name="widget_countdown_label">Звонки и каникулы</string>
+    <string name="widget_countdown_desc">Таймер до звонка, обратный отсчёт до каникул и расписание звонков</string>
+
+    <string name="widget_dashboard_label">Сводка дня</string>
+    <string name="widget_dashboard_desc">Комбинированный хаб: урок, ДЗ, свежие оценки и баланс питания</string>
+
+    <string name="widget_events_label">События и посещаемость</string>
+    <string name="widget_events_desc">Процент посещаемости, рейтинг в классе и свежие события школы</string>
+</resources>
